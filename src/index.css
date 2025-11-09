@@ -1,0 +1,89 @@
+:root {
+  --accent: #2b6cb0;
+  --muted: #666;
+  --bg: #f7fafc;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: Inter, ui-sans-serif, system-ui, Segoe UI, Roboto, "Helvetica Neue", Arial;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: #111;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: white;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.brand {
+  text-decoration: none;
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 1.2rem;
+  margin-right: auto;
+}
+
+.search-container {
+  position: relative;
+  width: 320px;
+  max-width: 40vw;
+}
+.search-input {
+  width: 100%;
+  padding: .6rem .75rem;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+.dropdown {
+  position: absolute;
+  left: 0;
+  right: 0;
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  margin-top: .4rem;
+  max-height: 300px;
+  overflow: auto;
+  box-shadow: 0 8px 24px rgba(16,24,40,0.06);
+}
+.dropdown-item {
+  display: flex;
+  gap: .6rem;
+  padding: .6rem;
+  align-items: center;
+  cursor: pointer;
+  border-bottom: 1px solid #fbfbfb;
+}
+.dropdown-item:hover {
+  background: #f3f6fb;
+}
+.item-id {
+  font-size: .8rem;
+  color: #888;
+}
+.item-name {
+  font-weight: 600;
+}
+.item-cuisine {
+  font-size: .8rem;
+  color: var(--muted);
+}
+.footer {
+  text-align: center;
+  padding: 1rem;
+  color: var(--muted);
+  border-top: 1px solid #eee;
+  margin-top: 2rem;
+}
